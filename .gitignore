@@ -1,0 +1,7 @@
+node_modules/
+dist/
+data/
+public/uploads/
+api/config.php
+.env
+.DS_Store

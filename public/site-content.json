@@ -1,0 +1,600 @@
+{
+  "site": {
+    "name": "Artisan Michel Rénovation",
+    "tagline": "Couverture, rénovation et finitions de confiance",
+    "location": "Intervention locale sur demande",
+    "email": "artisanmichelrenove@gmail.com",
+    "phone": "06 83 99 93 39",
+    "ctaPrimary": "Demander un devis",
+    "ctaSecondary": "Voir les réalisations"
+  },
+  "hero": {
+    "eyebrow": "Entreprise artisanale",
+    "title": "Des chantiers qui rassurent au premier regard.",
+    "subheadline": "Intervention rapide — Île-de-France",
+    "description": "Toitures • Façades • Peinture • Maçonnerie • finitions extérieures",
+    "highlight": "Disponible pour vos urgences et projets de rénovation."
+  },
+  "intro": {
+    "eyebrow": "Entreprise artisanale",
+    "title": "Artisan — Île-de-France",
+    "descriptionStart": "Vous recherchez un artisan professionnel, sérieux et réactif pour vos travaux de rénovation ?",
+    "descriptionMiddle": "Artisan Michel Rénovation",
+    "descriptionEnd": " met son savoir-faire au service des particuliers et des professionnels pour tous vos travaux de couverture, rénovation de toiture, peinture extérieure et intérieure, maçonnerie et finitions extérieures.",
+    "descriptionBottom": "Nous intervenons rapidement pour assurer la protection, l’étanchéité et la durabilité de votre maison."
+  },
+  "trustPoints": [
+    {
+      "title": "Décennale",
+      "text": "garantie 10 ans"
+    },
+    {
+      "title": "Disponible",
+      "text": "24h/24, 7j/7"
+    },
+    {
+      "title": "Devis gratuit",
+      "text": "diagnostic offert"
+    }
+  ],
+  "stats": [
+    {
+      "value": "10+",
+      "label": "années de terrain"
+    },
+    {
+      "value": "48h",
+      "label": "pour un premier retour"
+    },
+    {
+      "value": "5",
+      "label": "pôles de service"
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Client Google",
+      "rating": "5",
+      "status": "published",
+      "text": "Intervention sérieuse, chantier propre et premier échange très rassurant."
+    },
+    {
+      "author": "Avis client",
+      "rating": "5",
+      "status": "published",
+      "text": "Devis clair, équipe réactive et résultat final très propre."
+    },
+    {
+      "author": "Particulier",
+      "rating": "5",
+      "status": "published",
+      "text": "Très bon contact du début à la fin, avec des travaux réalisés proprement."
+    }
+  ],
+  "services": [
+    {
+      "title": "Couverture",
+      "description": "Recherche de fuites, entretien, réparation, rénovation complète et finitions zinguerie.",
+      "href": "/couverture.html",
+      "image": "",
+      "alt": "Travaux de couverture"
+    },
+    {
+      "title": "Maçonnerie",
+      "description": "Murets, reprises, seuils, petites extensions, reprises de façades et travaux structurels légers.",
+      "href": "/maconnerie.html",
+      "image": "",
+      "alt": "Travaux de maçonnerie"
+    },
+    {
+      "title": "Peinture intérieure",
+      "description": "Préparation des murs et plafonds, rafraîchissement, protection des supports et finitions propres.",
+      "href": "/peinture.html",
+      "image": "",
+      "alt": "Peinture intérieure"
+    },
+    {
+      "title": "Peinture extérieure",
+      "description": "Façades, boiseries, supports extérieurs et finitions durables pour protéger et embellir.",
+      "href": "/peinture.html",
+      "image": "",
+      "alt": "Peinture extérieure"
+    }
+  ],
+  "projects": [
+    {
+      "category": "Couverture",
+      "title": "Reprise de toiture et étanchéité",
+      "description": "Diagnostic, remplacement des éléments fatigués et nettoyage complet.",
+      "image": "",
+      "beforeAfter": "Avant / Après"
+    },
+    {
+      "category": "Peinture",
+      "title": "Façade ravivée et protégée",
+      "description": "Préparation, traitement et mise en teinte pour un rendu net et durable.",
+      "image": "",
+      "beforeAfter": "Extérieur"
+    },
+    {
+      "category": "Maçonnerie",
+      "title": "Muret et reprise d'entrée",
+      "description": "Reprise des lignes, joints propres et finitions plus contemporaines.",
+      "image": "",
+      "beforeAfter": "Transformation"
+    },
+    {
+      "category": "Travaux divers",
+      "title": "Nettoyage et valorisation des abords",
+      "description": "Végétation maîtrisée, zones dégagées et mise en valeur de l'existant.",
+      "image": "",
+      "beforeAfter": "Mise en valeur"
+    }
+  ],
+  "process": [
+    {
+      "step": "01",
+      "title": "Premier contact",
+      "description": "Le client explique son besoin, envoie des photos si besoin et obtient un premier retour clair."
+    },
+    {
+      "step": "02",
+      "title": "Visite et devis",
+      "description": "Le chantier est analysé puis un devis simple et compréhensible est proposé."
+    },
+    {
+      "step": "03",
+      "title": "Intervention",
+      "description": "Le chantier avance avec un rendu propre, une communication directe et des finitions soignées."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Claire M.",
+      "quote": "Intervention rapide, chantier propre et explications très claires du début à la fin."
+    },
+    {
+      "name": "Nicolas R.",
+      "quote": "La façade a complètement changé. Le rendu est net et très pro."
+    },
+    {
+      "name": "Sarah D.",
+      "quote": "Très réactif pour notre toiture, devis rapide et travail sérieux."
+    }
+  ],
+  "blog": [
+    {
+      "slug": "reperer-fuite-toiture",
+      "category": "Couverture",
+      "title": "Comment repérer une fuite de toiture avant qu’elle ne s’aggrave ?",
+      "excerpt": "Taches au plafond, odeur d’humidité, tuile déplacée : les signaux à regarder pour agir avant que les dégâts ne s’installent.",
+      "date": "Avril 2026",
+      "readingTime": "4 min",
+      "sections": [
+        {
+          "heading": "Les premiers signes à surveiller",
+          "text": "Une fuite n’apparaît pas toujours avec une grosse entrée d’eau. Une auréole au plafond, une odeur d’humidité, une peinture qui cloque ou une zone sombre près d’un mur peuvent déjà indiquer un défaut d’étanchéité."
+        },
+        {
+          "heading": "Pourquoi intervenir rapidement ?",
+          "text": "Plus l’eau reste longtemps dans les matériaux, plus elle peut abîmer l’isolation, les plafonds et les supports. Une intervention rapide permet de localiser l’origine du problème et de limiter les réparations."
+        },
+        {
+          "heading": "Ce qu’il faut préparer avant l’appel",
+          "text": "Prenez quelques photos de la zone concernée, notez depuis quand le problème est visible et indiquez si la fuite apparaît seulement après la pluie. Ces éléments aident à préparer un premier diagnostic."
+        }
+      ]
+    },
+    {
+      "slug": "renover-ou-reparer-toiture",
+      "category": "Couverture",
+      "title": "Quand faut-il rénover sa toiture plutôt que la réparer ?",
+      "excerpt": "Quelques repères simples pour comprendre si une reprise locale suffit ou si une rénovation plus complète devient préférable.",
+      "date": "Avril 2026",
+      "readingTime": "5 min",
+      "sections": [
+        {
+          "heading": "La réparation ciblée",
+          "text": "Quand le problème est localisé, une réparation peut suffire : élément déplacé, tuile abîmée, raccord sensible ou petite infiltration. L’objectif est alors de corriger la zone sans alourdir le chantier."
+        },
+        {
+          "heading": "La rénovation plus complète",
+          "text": "Si plusieurs zones sont fatiguées, si la toiture a perdu en étanchéité ou si les défauts reviennent régulièrement, une rénovation plus globale peut devenir plus cohérente et plus durable."
+        },
+        {
+          "heading": "Le bon réflexe",
+          "text": "Un diagnostic sur place permet de vérifier l’état général, les points sensibles et les priorités. Le devis doit rester clair pour comprendre ce qui est nécessaire et ce qui peut attendre."
+        }
+      ]
+    },
+    {
+      "slug": "nettoyage-demoussage-toiture",
+      "category": "Entretien",
+      "title": "Nettoyage et démoussage : pourquoi l’entretien protège la toiture",
+      "excerpt": "Mousse, humidité et dépôts peuvent fragiliser les matériaux. Un entretien adapté aide à garder une toiture plus saine dans le temps.",
+      "date": "Avril 2026",
+      "readingTime": "3 min",
+      "sections": [
+        {
+          "heading": "Une toiture plus lisible",
+          "text": "Le nettoyage permet de retrouver une surface plus nette et de mieux voir les éléments abîmés, déplacés ou fragilisés. C’est souvent une bonne base avant de décider d’une reprise."
+        },
+        {
+          "heading": "Limiter l’humidité",
+          "text": "La mousse et les dépôts peuvent retenir l’eau. En les traitant correctement, on aide la couverture à mieux sécher et à conserver une meilleure tenue dans le temps."
+        },
+        {
+          "heading": "Un entretien adapté au support",
+          "text": "Chaque toiture doit être traitée selon son état et son matériau. L’objectif n’est pas d’agresser la surface, mais de nettoyer proprement et de préserver la couverture."
+        }
+      ]
+    },
+    {
+      "slug": "preparer-facade-peinture-exterieure",
+      "category": "Peinture extérieure",
+      "title": "Peinture extérieure : préparer une façade pour un résultat durable",
+      "excerpt": "Avant la couleur, il y a le support : nettoyage, reprises et préparation changent fortement la tenue finale de la peinture.",
+      "date": "Avril 2026",
+      "readingTime": "4 min",
+      "sections": [
+        {
+          "heading": "Observer l’état du support",
+          "text": "Avant de peindre, il faut vérifier si la façade présente des fissures, des zones farinantes, de l’humidité ou des parties qui se décollent. La préparation dépend toujours de ce constat."
+        },
+        {
+          "heading": "Préparer avant d’appliquer",
+          "text": "Une peinture extérieure durable commence par un support propre et cohérent. Nettoyage, reprises et protection des zones sensibles évitent un rendu fragile ou irrégulier."
+        },
+        {
+          "heading": "Chercher une finition homogène",
+          "text": "Une façade réussie doit être propre, régulière et adaptée à l’existant. La couleur compte, mais la préparation reste la vraie base du résultat final."
+        }
+      ]
+    },
+    {
+      "slug": "peinture-interieure-murs-plafonds",
+      "category": "Peinture intérieure",
+      "title": "Peinture intérieure : murs, plafonds et supports abîmés",
+      "excerpt": "Un rendu propre dépend autant de l’application que des petites reprises effectuées avant la mise en peinture.",
+      "date": "Avril 2026",
+      "readingTime": "4 min",
+      "sections": [
+        {
+          "heading": "Préparer les murs",
+          "text": "Les fissures, petits trous ou anciennes traces doivent être repris avant la peinture. Cette étape permet d’obtenir un rendu plus net et plus agréable dans la pièce."
+        },
+        {
+          "heading": "Soigner les plafonds",
+          "text": "Un plafond demande une application régulière et une bonne préparation. Les défauts y sont souvent visibles avec la lumière, d’où l’importance d’un travail propre."
+        },
+        {
+          "heading": "Protéger le chantier",
+          "text": "Un chantier intérieur doit rester organisé : protection des sols, des meubles et des zones à conserver. Le rendu final dépend aussi de cette rigueur."
+        }
+      ]
+    },
+    {
+      "slug": "maconnerie-exterieure-fissures-murets",
+      "category": "Maçonnerie",
+      "title": "Maçonnerie extérieure : fissures, murets et seuils à surveiller",
+      "excerpt": "Certaines reprises évitent que les défauts visuels ne deviennent des problèmes plus importants pour la tenue de l’ensemble.",
+      "date": "Avril 2026",
+      "readingTime": "3 min",
+      "sections": [
+        {
+          "heading": "Les défauts visibles",
+          "text": "Fissures, seuils abîmés, murets dégradés ou enduits fatigués donnent rapidement une impression de chantier négligé. Une reprise ciblée peut remettre l’ensemble en valeur."
+        },
+        {
+          "heading": "Reprendre proprement",
+          "text": "L’objectif n’est pas seulement de cacher le défaut, mais de reprendre la zone pour obtenir une finition cohérente, solide et plus durable."
+        },
+        {
+          "heading": "Valoriser l’extérieur",
+          "text": "Une maçonnerie propre améliore la lecture générale d’une entrée, d’une façade ou d’un accès. Ce sont souvent des détails qui changent l’impression finale."
+        }
+      ]
+    },
+    {
+      "slug": "preparer-demande-devis-renovation",
+      "category": "Devis",
+      "title": "Préparer une demande de devis : les informations vraiment utiles",
+      "excerpt": "Photos, adresse, description du besoin et urgence éventuelle : une demande claire permet un premier retour plus rapide.",
+      "date": "Avril 2026",
+      "readingTime": "3 min",
+      "sections": [
+        {
+          "heading": "Décrire le besoin simplement",
+          "text": "Expliquez le type de travaux souhaités, la zone concernée et ce que vous avez remarqué. Même une description courte peut déjà orienter le premier échange."
+        },
+        {
+          "heading": "Ajouter des photos",
+          "text": "Des photos du chantier, de près et avec un peu de recul, aident à comprendre la situation avant la visite. Elles ne remplacent pas le diagnostic, mais elles font gagner du temps."
+        },
+        {
+          "heading": "Préciser l’adresse et l’urgence",
+          "text": "L’adresse permet d’organiser l’intervention. Si la situation est urgente, indiquez-le clairement pour prioriser le retour."
+        }
+      ]
+    },
+    {
+      "slug": "intervention-ile-de-france-premier-echange",
+      "category": "Île-de-France",
+      "title": "Intervention en Île-de-France : comment se passe le premier échange ?",
+      "excerpt": "Du premier appel à la visite du chantier, voici comment avancer simplement avec un artisan pour cadrer le besoin.",
+      "date": "Avril 2026",
+      "readingTime": "2 min",
+      "sections": [
+        {
+          "heading": "Un premier contact clair",
+          "text": "Le premier échange sert à comprendre votre besoin, la localisation du chantier et le niveau d’urgence. L’objectif est d’éviter les zones floues dès le départ."
+        },
+        {
+          "heading": "Une visite si nécessaire",
+          "text": "Selon le chantier, une visite permet de vérifier l’état réel, les accès, les supports et les contraintes. C’est souvent indispensable pour un devis sérieux."
+        },
+        {
+          "heading": "Un devis lisible",
+          "text": "Le devis doit aider à comprendre ce qui est prévu, pourquoi et dans quel ordre. La transparence rassure avant de lancer les travaux."
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "title": "Parlons de votre chantier",
+    "description": "Devis gratuit, premier échange rapide et intervention selon disponibilités.",
+    "address": "Zone d'intervention communiquée sur demande",
+    "hours": "Lundi au samedi, 8h00 - 19h00"
+  },
+  "about": {
+    "heroEyebrow": "Entreprise artisanale",
+    "heroTitle": "Artisan Michel Rénovation, savoir-faire local en Île-de-France.",
+    "heroDescription": "Bienvenue chez <span class=\"brand-gradient-text\">Artisan Michel Rénovation</span>, votre partenaire de confiance pour la valorisation et la protection de votre habitat. Basés à Deuil-la-Barre, nous mettons notre expertise technique au service de vos projets de rénovation avec une exigence de qualité constante.",
+    "cardEyebrow": "Deuil-la-Barre",
+    "cardTitle": "Intervention en Île-de-France",
+    "storyEyebrow": "Proche de ses clients",
+    "storyTitle": "Une entreprise artisanale fondée sur la confiance.",
+    "storyFirst": "Derrière <span class=\"brand-gradient-text\">Artisan Michel Rénovation</span>, il y a avant tout la passion d’un métier et un engagement fort envers les habitants d’Île-de-France.",
+    "storySecond": "Chaque chantier est unique : nous privilégions la proximité, l’écoute et le conseil personnalisé. Une rénovation réussie repose sur une relation de confiance, avec un interlocuteur unique et une communication fluide tout au long des travaux.",
+    "skillsEyebrow": "Savoir-faire polyvalent",
+    "skillsTitle": "De la protection du toit à l’embellissement des murs.",
+    "pillarsEyebrow": "Une intervention claire",
+    "pillarsTitle": "Sérieux, propreté et devis lisible.",
+    "zoneEyebrow": "Zone d’intervention",
+    "zoneTitle": "Basés à Deuil-la-Barre, nous intervenons en Île-de-France.",
+    "zoneDescription": "Que votre projet concerne une toiture, une façade, une pièce intérieure ou des reprises de maçonnerie, nous nous déplaçons pour évaluer vos besoins et proposer des solutions adaptées.",
+    "skills": [
+      {
+        "title": "Toiture et couverture",
+        "text": "Travaux de toiture, détection de fuites, étanchéité et solutions durables pour protéger votre foyer.",
+        "image": ""
+      },
+      {
+        "title": "Peinture intérieure et extérieure",
+        "text": "Rafraîchissement des espaces, façades, supports préparés et finitions soignées.",
+        "image": ""
+      },
+      {
+        "title": "Maçonnerie et finitions",
+        "text": "Petites reprises, remise en état, finitions précises et ouvrages plus solides visuellement.",
+        "image": ""
+      }
+    ],
+    "pillars": [
+      {
+        "title": "Écoute",
+        "text": "Chaque chantier commence par l’écoute, le conseil et une lecture claire du besoin."
+      },
+      {
+        "title": "Devis clair",
+        "text": "Les devis sont détaillés, expliqués et pensés pour éviter les mauvaises surprises."
+      },
+      {
+        "title": "Travail soigné",
+        "text": "Les interventions sont menées avec soin, propreté et respect des règles de l’art."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Est-ce que le devis est gratuit ?",
+      "answer": "Oui, le premier échange et le devis sont gratuits selon la nature du chantier."
+    },
+    {
+      "question": "Peut-on envoyer des photos avant la visite ?",
+      "answer": "Oui, c’est même conseillé pour obtenir un premier retour plus rapide."
+    },
+    {
+      "question": "Travaillez-vous sur plusieurs types de prestations ?",
+      "answer": "Oui, couverture, maçonnerie, peinture intérieure et extérieure, ainsi que différents travaux de rénovation."
+    },
+    {
+      "question": "Dans quelle zone intervenez-vous ?",
+      "answer": "Artisan Michel Rénovation intervient à Deuil-la-Barre et plus largement dans toute l’Île-de-France selon la nature du chantier."
+    },
+    {
+      "question": "Peut-on demander une intervention urgente ?",
+      "answer": "Oui, selon la situation et la disponibilité, un premier retour rapide peut être organisé pour les demandes urgentes."
+    },
+    {
+      "question": "Quels types de travaux réalisez-vous ?",
+      "answer": "Nous intervenons sur la couverture, la maçonnerie, la peinture intérieure et extérieure, ainsi que sur différents travaux de rénovation complémentaires."
+    },
+    {
+      "question": "Faut-il préparer quelque chose avant votre venue ?",
+      "answer": "Le plus utile est de rassembler quelques informations sur le besoin et, si possible, d'envoyer des photos pour faciliter le premier échange."
+    },
+    {
+      "question": "Peut-on demander un simple avis avant de lancer les travaux ?",
+      "answer": "Oui, un premier échange permet déjà de mieux comprendre la situation, de vérifier la faisabilité et d’orienter la suite du projet."
+    },
+    {
+      "question": "Travaillez-vous aussi pour des petits chantiers ?",
+      "answer": "Oui, certains chantiers concernent des reprises ciblées, des réparations ponctuelles ou des finitions à remettre en état."
+    },
+    {
+      "question": "Comment se passe le premier contact ?",
+      "answer": "Après votre appel ou votre demande de devis, nous revenons vers vous pour préciser le besoin, vérifier les éléments utiles et proposer la suite la plus adaptée."
+    },
+    {
+      "question": "Le chantier est-il protégé pendant les travaux ?",
+      "answer": "Oui, selon le type de prestation, les zones de travail sont préparées et protégées afin de garder un chantier aussi propre et maîtrisé que possible."
+    }
+  ],
+  "pages": {
+    "couverture": {
+      "heroEyebrow": "Service couverture",
+      "heroTitle": "Travaux de couverture fiables et durables.",
+      "heroDescription": "Fuite, rénovation, étanchéité, zinguerie, isolation ou entretien : un accompagnement complet pour protéger votre habitat et améliorer la tenue de votre toiture dans le temps.",
+      "heroCardTitle": "Intervention rapide",
+      "heroCardText": "Diagnostic clair, devis gratuit et suivi sérieux sur toute l’Île-de-France.",
+      "ctaEyebrow": "Intervention rapide",
+      "ctaTitle": "Demandez une intervention toiture claire, rapide et sérieuse.",
+      "ctaText": "Estimation gratuite, premier retour rapide et accompagnement simple du diagnostic jusqu'aux finitions.",
+      "sections": [
+        {
+          "title": "Détection de fuites et réparations ciblées",
+          "text": "Quand une infiltration apparaît, l'objectif est d'intervenir vite, de sécuriser la zone et de corriger l'origine du problème sans alourdir inutilement le chantier.",
+          "bulletsText": "Recherche de fuite visible ou ponctuelle\nRemplacement d'éléments abîmés ou déplacés\nRéparation locale pour stopper rapidement les infiltrations",
+          "image": "",
+          "alt": "Détection de fuite sur toiture"
+        },
+        {
+          "title": "Pose de toiture neuve et rénovation complète",
+          "text": "Pour une construction neuve ou une toiture fatiguée, la prestation couvre la remise à niveau de l'ensemble avec une lecture claire des besoins, des matériaux et des finitions.",
+          "bulletsText": "Pose de toiture neuve\nRéfection partielle ou complète\nRendu propre et cohérent avec l’existant",
+          "image": "",
+          "alt": "Pose de toiture neuve"
+        },
+        {
+          "title": "Nettoyage, démoussage et entretien durable",
+          "text": "L'entretien régulier aide à prolonger la durée de vie de la toiture, à garder un aspect net et à limiter les dégradations liées à l'humidité ou aux végétations.",
+          "bulletsText": "Nettoyage de surface et remise en état visuelle\nDémoussage soigné selon le support\nEntretien pour préserver la tenue dans le temps",
+          "image": "",
+          "alt": "Nettoyage et démoussage de toiture"
+        },
+        {
+          "title": "Étanchéité, zinguerie et raccords sensibles",
+          "text": "Les points techniques comme les raccords, les solins, les noues ou les évacuations demandent un travail précis pour protéger durablement la maison contre l'eau.",
+          "bulletsText": "Travaux d’étanchéité localisés\nFinitions de zinguerie et raccords\nProtection des zones les plus exposées",
+          "image": "",
+          "alt": "Travaux d’étanchéité"
+        },
+        {
+          "title": "Fenêtres de toit et isolation de toiture",
+          "text": "Au-delà de la couverture elle-même, la toiture peut aussi gagner en confort et en performance avec des ouvertures bien intégrées et une isolation mieux pensée.",
+          "bulletsText": "Création ou remplacement de fenêtre de toit\nIntégration propre dans la couverture\nIsolation de toiture pour améliorer le confort",
+          "image": "",
+          "alt": "Fenêtre de toit",
+          "secondaryImage": "",
+          "secondaryAlt": "Isolation de toiture"
+        },
+        {
+          "title": "Finitions techniques et zinguerie",
+          "text": "Les finitions métalliques et les éléments de zinguerie participent directement à la bonne évacuation des eaux et à la qualité générale du chantier.",
+          "bulletsText": "Habillages et raccords métalliques\nÉvacuation de l’eau plus fiable\nFinitions précises et durables",
+          "image": "",
+          "alt": "Zinguerie et finitions de toiture"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Fuites et infiltrations",
+          "text": "Localisation rapide et correction ciblée pour protéger l'intérieur sans laisser le problème s'installer."
+        },
+        {
+          "title": "Toiture vieillissante",
+          "text": "Rénovation partielle ou complète quand la couverture perd en tenue, en sécurité ou en aspect."
+        },
+        {
+          "title": "Raccords et étanchéité",
+          "text": "Traitement des zones sensibles pour fiabiliser l'ensemble et limiter les entrées d'eau."
+        },
+        {
+          "title": "Confort thermique",
+          "text": "Isolation et finitions mieux pensées pour gagner en protection, en confort et en performance."
+        }
+      ]
+    },
+    "maconnerie": {
+      "heroEyebrow": "Service maçonnerie",
+      "heroTitle": "Travaux de<br />maçonnerie soignés.",
+      "heroDescription": "Artisan Michel Rénovation intervient pour vos travaux de maçonnerie extérieure et intérieure : reprises, rénovation, remise en état et finitions propres pour un résultat durable.",
+      "heroCardTitle": "Travail garanti",
+      "heroCardText": "Devis gratuit, intervention soignée et finitions propres sur chaque chantier.",
+      "exteriorEyebrow": "Maçonnerie extérieure",
+      "exteriorTitle": "Façades, murets et reprises extérieures.",
+      "exteriorText": "Nous réalisons vos travaux de maçonnerie extérieure pour remettre en état les parties abîmées, reprendre les fissures, rénover les façades et redonner un rendu propre, solide et durable à l'ensemble.",
+      "interiorEyebrow": "Maçonnerie intérieure",
+      "interiorTitle": "Maçonnerie intérieure et remise en état.",
+      "interiorText": "En intérieur, nous réalisons les reprises, remises en état et rénovations nécessaires pour retrouver des volumes propres, des surfaces nettes et des finitions plus soignées.",
+      "ctaEyebrow": "Intervention rapide",
+      "ctaTitle": "Demandez une intervention maçonnerie claire et soignée.",
+      "ctaText": "Premier échange rapide, devis gratuit et travaux réalisés avec sérieux pour un rendu propre et durable.",
+      "cards": [
+        {
+          "title": "Rénovation extérieure",
+          "text": "Façades, murets, marches, fissures et surfaces abîmées reprises avec un rendu plus propre et plus durable."
+        },
+        {
+          "title": "Rénovation intérieure",
+          "text": "Travaux intérieurs de reprise, remise en état et rénovation pour retrouver des surfaces nettes et bien finies."
+        },
+        {
+          "title": "Reprises ciblées",
+          "text": "Réparation de zones dégradées, reprises ponctuelles et correction des défauts qui nuisent au rendu ou à la tenue."
+        },
+        {
+          "title": "Finitions propres",
+          "text": "Le chantier ne se limite pas à réparer : il doit aussi laisser un résultat net, cohérent et rassurant."
+        }
+      ]
+    },
+    "peinture": {
+      "heroEyebrow": "Service peinture",
+      "heroTitle": "Travaux de<br />peinture soignés.",
+      "heroDescription": "Artisan Michel Rénovation réalise vos travaux de peinture intérieure et extérieure avec une préparation sérieuse des supports, un chantier propre et un rendu net jusque dans les finitions.",
+      "heroCardTitle": "Rendu propre",
+      "heroCardText": "Devis gratuit, préparation soignée et finitions nettes pour l’intérieur comme l’extérieur.",
+      "ctaEyebrow": "Intervention rapide",
+      "ctaTitle": "Demandez des travaux de peinture clairs et soignés.",
+      "ctaText": "Premier échange rapide, devis gratuit et accompagnement simple pour vos projets intérieurs et extérieurs.",
+      "sections": [
+        {
+          "eyebrow": "Peinture extérieure",
+          "title": "Façades, boiseries et surfaces exposées.",
+          "text": "Nous intervenons sur les supports extérieurs pour rénover l’aspect du bâti, protéger les surfaces et retrouver un rendu plus net, plus homogène et plus durable malgré les contraintes climatiques.",
+          "bulletsText": "Préparation sérieuse des surfaces avant peinture\nTravaux sur façades, boiseries et éléments extérieurs\nFinition propre et meilleure tenue dans le temps",
+          "image": "",
+          "alt": "Peinture extérieure"
+        },
+        {
+          "eyebrow": "Peinture intérieure",
+          "title": "Murs, plafonds et finitions intérieures.",
+          "text": "En intérieur, l’objectif est de retrouver des pièces lumineuses, propres et agréables à vivre, grâce à une mise en peinture soignée, une bonne préparation et une finition nette dans chaque volume.",
+          "bulletsText": "Peinture intérieure avec chantier propre et protégé\nReprises, remise en état et finitions régulières\nRésultat clair, soigné et cohérent avec l’existant",
+          "image": "",
+          "alt": "Peinture intérieure"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Peinture extérieure",
+          "text": "Façades, boiseries, dessous de toit et surfaces exposées avec une préparation sérieuse et une tenue pensée pour durer."
+        },
+        {
+          "title": "Peinture intérieure",
+          "text": "Murs, plafonds, reprises et finitions soignées pour retrouver des pièces propres, lumineuses et nettes."
+        },
+        {
+          "title": "Préparation des supports",
+          "text": "Nettoyage, reprise des défauts, protection et mise en peinture dans un déroulé clair et propre."
+        },
+        {
+          "title": "Finitions durables",
+          "text": "Un rendu visuel soigné, cohérent avec l’existant, et pensé pour garder sa tenue dans le temps."
+        }
+      ]
+    }
+  }
+}
